@@ -18,7 +18,9 @@ Official product, architecture and integration documentation maintained by **Art
 - [arta-core](https://github.com/artablok/arta-core) — ecosystem specifications.
 - [arta-node](https://github.com/artablok/arta-node) — node implementation and architecture.
 - [arta-sdk](https://github.com/artablok/arta-sdk) — client SDK.
-- [arta-improvement-proposals](https://github.com/artablok/arta-improvement-proposals) — governance and protocol proposals.
+- [arta-ai-lab](https://github.com/artablok/arta-ai-lab) — applied AI and agent evaluation research.
+- [pts-historical-restoration](https://github.com/artablok/pts-historical-restoration) — historical blockchain engineering evidence.
+- [arta-quantum](https://github.com/artablok/arta-quantum) — independent blockchain infrastructure research.
 
 ## Documentation principles
 
