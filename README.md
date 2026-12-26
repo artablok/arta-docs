@@ -18,7 +18,7 @@ Official product, architecture and integration documentation maintained by **Art
 - [arta-core](https://github.com/artablok/arta-core) — ecosystem specifications.
 - [arta-node](https://github.com/artablok/arta-node) — node implementation and architecture.
 - [arta-sdk](https://github.com/artablok/arta-sdk) — client SDK.
-- [arta-improvement-proposals](https://github.com/artablok/arta-improvement-proposals) — governance and protocol proposals.
+- [arta-improvement-proposals](Arta Improvement Proposals (historical; pending archival decision)) — governance and protocol proposals.
 
 ## Documentation principles
 
